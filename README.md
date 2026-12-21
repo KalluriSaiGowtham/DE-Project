@@ -1,15 +1,32 @@
-In this project, I worked on predicting customer churn for an e-commerce platform using machine learning techniques.
-The goal was to determine whether a customer is likely to stop using the service based on their behavior and attributes.
-I began by cleaning and preprocessing the dataset, converting all categorical values into numeric form and applying scaling to improve model performance.
-After preparing the data, I explored and compared several classification algorithms to find the most effective model for churn prediction.
+# E-commerce Customer Churn Prediction
 
-The models I implemented included:
-Logistic Regression
-Naive Bayes
-Decision Tree
-Random Forest
-K-Nearest Neighbors (KNN)
-Support Vector Machine (SVM)
-Quadratic Discriminant Analysis (QDA)
+Predicting whether an e-commerce customer is likely to churn, based on their behavior and attributes, and comparing several classification models to find the most effective approach.
 
-I split the data into 80% for training and 20% for testing, and evaluated the performance of each model using metrics like accuracy, precision, recall, and ROC-AUC curves.
+## Approach
+
+1. **Cleaning & preprocessing** — handled missing/inconsistent values, converted categorical features to numeric form, and scaled features to improve model performance.
+2. **Model comparison** — trained and compared:
+   - Logistic Regression
+   - Naive Bayes
+   - Decision Tree
+   - Random Forest
+   - K-Nearest Neighbors (KNN)
+   - Support Vector Machine (SVM)
+   - Quadratic Discriminant Analysis (QDA)
+3. **Evaluation** — 80/20 train-test split, evaluated with accuracy, precision, recall, and ROC-AUC.
+
+## Repository contents
+
+- `Ecommerce.ipynb` — end-to-end notebook: data cleaning, preprocessing, model training, and evaluation.
+
+## How to run
+
+Open `Ecommerce.ipynb` in Jupyter Notebook or Google Colab and run the cells in order.
+
+## Tech stack
+
+Python · pandas · scikit-learn · Jupyter Notebook
+
+## Author
+
+[Sai Gowtham](https://github.com/KalluriSaiGowtham) — AI/ML Engineer working in insurance and payments.
